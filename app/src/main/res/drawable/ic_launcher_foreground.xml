@@ -4,17 +4,8 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- One UI 9.5 Squircle grid mark -->
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M34,26 h10 c4.4,0 8,3.6 8,8 v10 c0,4.4 -3.6,8 -8,8 h-10 c-4.4,0 -8,-3.6 -8,-8 v-10 c0,-4.4 3.6,-8 8,-8 z" />
-    <path
-        android:fillColor="#90CAF9"
-        android:pathData="M64,26 h10 c4.4,0 8,3.6 8,8 v10 c0,4.4 -3.6,8 -8,8 h-10 c-4.4,0 -8,-3.6 -8,-8 v-10 c0,-4.4 3.6,-8 8,-8 z" />
-    <path
-        android:fillColor="#B39DDB"
-        android:pathData="M34,56 h10 c4.4,0 8,3.6 8,8 v10 c0,4.4 -3.6,8 -8,8 h-10 c-4.4,0 -8,-3.6 -8,-8 v-10 c0,-4.4 3.6,-8 8,-8 z" />
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M64,56 h10 c4.4,0 8,3.6 8,8 v10 c0,4.4 -3.6,8 -8,8 h-10 c-4.4,0 -8,-3.6 -8,-8 v-10 c0,-4.4 3.6,-8 8,-8 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M34,26 h10 c4.4,0 8,3.6 8,8 v10 c0,4.4 -3.6,8 -8,8 h-10 c-4.4,0 -8,-3.6 -8,-8 v-10 c0,-4.4 3.6,-8 8,-8 z" />
+    <path android:fillColor="#90CAF9" android:pathData="M64,26 h10 c4.4,0 8,3.6 8,8 v10 c0,4.4 -3.6,8 -8,8 h-10 c-4.4,0 -8,-3.6 -8,-8 v-10 c0,-4.4 3.6,-8 8,-8 z" />
+    <path android:fillColor="#B39DDB" android:pathData="M34,56 h10 c4.4,0 8,3.6 8,8 v10 c0,4.4 -3.6,8 -8,8 h-10 c-4.4,0 -8,-3.6 -8,-8 v-10 c0,-4.4 3.6,-8 8,-8 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M64,56 h10 c4.4,0 8,3.6 8,8 v10 c0,4.4 -3.6,8 -8,8 h-10 c-4.4,0 -8,-3.6 -8,-8 v-10 c0,-4.4 3.6,-8 8,-8 z" />
 </vector>

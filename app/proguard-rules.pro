@@ -1,2 +1,1 @@
-# Keep app classes and Compose rules
--keep class com.oneui.iconpack.** { *; }
+-keep class com.oneui95.launcher.** { *; }

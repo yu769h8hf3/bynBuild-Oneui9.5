@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.oneui.iconpack"
+    namespace = "com.oneui95.launcher"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.oneui.iconpack"
+        applicationId = "com.oneui95.launcher"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
