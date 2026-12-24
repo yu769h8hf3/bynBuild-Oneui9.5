@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <version>1</version>
+    <category title="One UI 9.5" />
+    <item drawable="oneui_phone" />
+    <item drawable="oneui_messages" />
+    <item drawable="oneui_camera" />
+    <item drawable="oneui_gallery" />
+    <item drawable="oneui_settings" />
+    <item drawable="oneui_browser" />
+    <item drawable="oneui_clock" />
+    <item drawable="oneui_calendar" />
+    <item drawable="oneui_calculator" />
+    <item drawable="oneui_music" />
+    <item drawable="oneui_maps" />
+    <item drawable="oneui_files" />
+</resources>
